@@ -22,3 +22,7 @@ kagglehub
 poutyne
 segmentation-models-pytorch
 ultralytics
+
+albumentations
+tsfresh
+dask[dataframe]

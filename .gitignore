@@ -22,3 +22,8 @@ lab08/test_img.jpg
 lab10/fine-tunned-model/
 lab10/my_complete_model/
 lab12/ddpm-butterflies-128/
+
+lab13/data/
+lab14/data/
+lab13/.cache/
+lab14/submission.csv
